@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Rate My Howard Professor",
+  "version": "1.0.0",
+  "description": "See your professors’ ratings right where you register for classes.",
+  "action": {
+    "default_popup": "index.html"
+  },
+  "permissions": [
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://www.myworkday.com/howard/*",
+    "https://www.myworkday.com/howard/*"
+  ],
+  "icons": {
+    "32": "nbLogo.png"
+  }
+}
